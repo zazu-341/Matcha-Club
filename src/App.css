@@ -1,0 +1,187 @@
+main{
+  width: 100%;
+  padding: 50px 7%;
+}
+
+h1{
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+h2{
+  font-size: 25px;
+}
+
+button {
+  background-color: #536B50;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+
+button:hover{
+  background-color: #344735;
+}
+
+/* Hhome */
+.home {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  background-color: #E5EBDD;
+}
+
+.hero {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero-subtitle {
+  color: #536B50;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.2;
+}
+
+
+.hero-description{
+  max-width: 550px;
+  margin: 20px auto 30px;
+  color: #657060;
+}
+
+.shop-button{
+  background-color: #536B50;
+  color: white;
+  padding: 13px 24px;
+  border-radius: 5px;
+}
+
+.shop-button:hover {
+  background-color: #344735;
+}
+
+/* Shopp */
+
+.shop-page > p {
+  color: #777;
+  margin-bottom: 35px;
+}
+
+/* productlist */
+
+.products{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.product-card{
+  background-color: white;
+  border: 1px solid #E2E3D8;
+  border-radius: 8px;
+}
+
+.product-image{
+  height: 190px;
+  background-color: #E5EBDD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #536B50;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-info h3 {
+  margin-top: 0;
+}
+
+.product-info p {
+  color: #777;
+}
+
+.product-price {
+  color: #344735 ;
+  font-weight: bold;
+}
+
+/* Searchbar */
+
+input{
+  padding: 12px;
+  border: 1px solid #DDE2D6;
+  border-radius: 5px;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 12px;
+}
+
+/* adminpage# */
+
+.admin-page h1,
+.admin-page > p {
+  text-align: center;
+}
+
+.admin-page > p {
+  color: #777;
+  margin-bottom: 35px;
+}
+
+.admin-page form {
+  background-color: white;
+  border: 1px solid #E2E3D8;
+  border-radius: 8px;
+  padding: 25px;
+  margin: 25px 0;
+}
+
+.admin-page form input {
+  display: block;
+  max-width: 100%;
+}
+
+.edit-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+
+
+@media (max-width: 600px) {
+  main {
+    padding: 30px 5%;
+  }
+
+  .hero h1{
+    font-size: 36px;
+  }
+
+  .navbar{
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links{
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+

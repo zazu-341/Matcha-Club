@@ -1,0 +1,53 @@
+:root{
+  font-family: Arial, sans-serif;
+  color: #344735;
+  background: #F7F5ED;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --cream: #F7F5ED;
+  --sage: #E5EBDD;
+  --green: #536B50;
+  --dark-green: #344735;
+  --border: #DDE2D6;
+  --white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea{
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a{
+  color: inherit;
+  text-decoration: none;
+}
+
+#root{
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1, h2, h3{
+  color: var(--dark-green);
+}
+
+p{
+  line-height: 1.6;
+}

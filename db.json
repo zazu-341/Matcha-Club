@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Ceremonial Matcha",
+      "description": "Premium Japanese Matcha Powder.",
+      "price": "$22.00"
+    },
+    {
+      "id": "2",
+      "name": "Bamboo Whisk",
+      "description": "Traditional bamboo matcha whisk.",
+      "price": "$12.00"
+    },
+    {
+      "id": "3",
+      "name": "Matcha bowl",
+      "description": "A beautiful ceramic bowl for your matcha.",
+      "price": "$24.00"
+    },
+    {
+      "id": "4",
+      "name": "Chashaku (bamboo matcha scoop)",
+      "description": "A scoop to easily scoop matcha powder from narrow tins.",
+      "price": "$18.00"
+    },
+    {
+      "id": "5",
+      "name": "Handheld Electric Frother",
+      "description": "To make quick lattes without traditional whisking.",
+      "price": "$8.00"
+    },
+    {
+      "id": "6",
+      "name": "Bent Glass Straws",
+      "description": "Makes the whole matcha experience more fun.",
+      "price": "$18.00"
+    },
+    {
+      "id": "7",
+      "name": "Matcha Ribbed tumbler",
+      "description": "Super cute to drink your matcha in.",
+      "price": "$9.00"
+    },
+    {
+      "id": "8",
+      "name": "The Ultimate Beginner Matcha Latte Kit",
+      "description": "Includes everything to get started with your matcha journey: Matcha powder, whisk, bowl, tumbler.",
+      "price": "$80.00"
+    }
+]
+
+}
