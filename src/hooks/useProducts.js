@@ -4,7 +4,7 @@ function useProducts(){
   const [products, setProducts] = useState([]);
 
   useEffect(() =>{
-    fetch('http://localhost:6001/products')
+    fetch('https://matchaclup-api.onrender.com/products')
       .then(response =>response.json())
       .then(data =>setProducts(data))
       .catch(error => console.error('Error fetching products:', error));
