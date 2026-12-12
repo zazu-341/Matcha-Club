@@ -1,7 +1,9 @@
-function ProductCard({name, description, price}){
+function ProductCard({name, description, price, image}){
   return (
     <div className="product-card">
-      <div className="product-image">Product image</div>
+      <div className="product-image">
+        <img src={image} alt={name}/>
+      </div>
 
       <div className="product-info">
         <h3>{name}</h3>

@@ -1,4 +1,4 @@
-main{
+main{ 
   width: 100%;
   padding: 50px 7%;
 }
@@ -185,3 +185,88 @@ input{
 }
 
 
+/*images*/
+.product-image {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+/* POLISHED PRODUCT CARDS */
+
+.product-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E3D8;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(52, 71, 53, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(52, 71, 53, 0.13);
+}
+
+.product-image {
+  height: 230px;
+  border-radius: 0;
+  background-color: #E5EBDD;
+}
+
+.product-info {
+  padding: 22px;
+}
+
+.product-info h3 {
+  color: #344735;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.product-price{
+  font-size: 18px !important;
+  margin: 15px 0;
+}
+
+.product-info button{
+  width: 100%;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.products {
+  gap: 30px;
+}
+
+.products{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+  width: 100%;
+  align-items: start;
+}
+
+.product-card{
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
